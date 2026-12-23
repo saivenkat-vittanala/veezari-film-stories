@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Site copy, contact details, video ids and image references live in `src/lib/site.ts`; pages import from there instead of repeating them. Why: one place to update business details.
+- Shared page furniture (header, footer, section parts) lives in `src/components/site/` and is mounted once in `src/routes/__root.tsx`. Why: every page shares the same shell.
+- Page paths keep the original WordPress slugs (`/about-us`, `/our-portfolio`, `/blogs`, `/contact-us`). Why: existing links to the old site keep working.

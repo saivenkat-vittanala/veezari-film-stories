@@ -1,0 +1,15 @@
+[
+  {"capability":"code","source":"WordPress (Axtra theme + Elementor) Duplicator backup","outcome":"Real pages rebuilt as app routes: /, /about-us, /our-portfolio, /blogs, /contact-us","status":"migrated","next_action":"none"},
+  {"capability":"template demo pages","source":"Axtra demo pages (services, careers, FAQs, team, dark variants, sample posts and project details)","outcome":"left out pending the user's answer","status":"pending","next_action":"user decides whether to bring them over"},
+  {"capability":"schema","source":"WordPress MySQL tables","outcome":"page content moved into code; contact_submissions table created","status":"migrated","next_action":"none"},
+  {"capability":"records","source":"wp_posts / wp_postmeta in the SQL dump","outcome":"real page copy, video links and images carried over; no form entries existed in the backup","status":"migrated","next_action":"none"},
+  {"capability":"auth identities","source":"wp_users (1 WordPress admin login)","outcome":"not migrated: the site has no visitor accounts","status":"not_applicable","next_action":"none"},
+  {"capability":"authorization","source":"WordPress admin only","outcome":"no signed-in area in the new site","status":"not_applicable","next_action":"none"},
+  {"capability":"uploaded file bytes","source":"wp-content/uploads","outcome":"logo, hero background and the real photos uploaded as assets","status":"migrated","next_action":"none"},
+  {"capability":"external providers","source":"YouTube embeds; Mailchimp plugin installed but no form on real pages","outcome":"YouTube embeds kept; Mailchimp not used","status":"migrated","next_action":"none"},
+  {"capability":"contact form","source":"Contact Form 7 emailing the WordPress admin","outcome":"form stores to contact_submissions and notifies the project owner","status":"verified","next_action":"none"},
+  {"capability":"public endpoints / webhooks / schedules","source":"WordPress core only (xmlrpc, wp-cron)","outcome":"none needed","status":"not_applicable","next_action":"none"},
+  {"capability":"secrets","source":"wp-config.php database credentials","outcome":"not read or copied","status":"not_applicable","next_action":"none"},
+  {"capability":"cutover","source":"veezarifilms.meramarket.in","outcome":"main page addresses kept the same","status":"pending","next_action":"publish and point the domain when ready"},
+  {"capability":"verification","source":"-","outcome":"all five pages opened in a browser; test form entry stored, owner notification sent, test row deleted","status":"verified","next_action":"none"}
+]
