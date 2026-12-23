@@ -24,6 +24,11 @@ export function SiteFooter() {
                 </Link>
               </li>
             ))}
+            <li>
+              <Link to="/sample-pages" className="transition-colors hover:text-primary">
+                Sample pages
+              </Link>
+            </li>
           </ul>
         </div>
         <div>

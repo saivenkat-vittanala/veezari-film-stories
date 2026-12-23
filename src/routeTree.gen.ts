@@ -11,9 +11,54 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutUsRouteImport } from './routes/about-us'
+import { Route as AboutUsDarkRouteImport } from './routes/about-us-dark'
+import { Route as AboutUsV2RouteImport } from './routes/about-us-v-2'
+import { Route as BlogRouteImport } from './routes/blog'
 import { Route as BlogsRouteImport } from './routes/blogs'
 import { Route as ContactUsRouteImport } from './routes/contact-us'
+import { Route as ContactUsDarkRouteImport } from './routes/contact-us-dark'
+import { Route as DigitalAgencyDarkRouteImport } from './routes/digital-agency-dark'
+import { Route as DonateYourDesignForNewestDesignersToTryBetterRouteImport } from './routes/donate-your-design-for-newest-designers-to-try-better'
+import { Route as FaqsRouteImport } from './routes/faqs'
+import { Route as FaqsDarkRouteImport } from './routes/faqs-dark'
+import { Route as HowToBringFoldToYourStartupCompanyWithAxtraRouteImport } from './routes/how-to-bring-fold-to-your-startup-company-with-axtra'
+import { Route as HowToManageATalentedAndSuccessfulDeSignTeamRouteImport } from './routes/how-to-manage-a-talented-and-successful-de-sign-team'
+import { Route as JobDetailsRouteImport } from './routes/job-details'
+import { Route as OurCareersRouteImport } from './routes/our-careers'
+import { Route as OurCareersDarkRouteImport } from './routes/our-careers-dark'
 import { Route as OurPortfolioRouteImport } from './routes/our-portfolio'
+import { Route as OurServicesRouteImport } from './routes/our-services'
+import { Route as OurServicesDarkRouteImport } from './routes/our-services-dark'
+import { Route as OurTeamRouteImport } from './routes/our-team'
+import { Route as OurTeamDarkRouteImport } from './routes/our-team-dark'
+import { Route as PortfolioDarkRouteImport } from './routes/portfolio-dark'
+import { Route as PortfolioDetailsRouteImport } from './routes/portfolio-details'
+import { Route as ProjectsRouteImport } from './routes/projects'
+import { Route as SamplePagesRouteImport } from './routes/sample-pages'
+import { Route as ServiceDetailsRouteImport } from './routes/service-details'
+import { Route as ServiceV2RouteImport } from './routes/service-v-2'
+import { Route as ServiceV2DarkRouteImport } from './routes/service-v-2-dark'
+import { Route as ServiceV3RouteImport } from './routes/service-v-3'
+import { Route as ServiceV3DarkRouteImport } from './routes/service-v-3-dark'
+import { Route as ServiceV4RouteImport } from './routes/service-v-4'
+import { Route as ServiceV4DarkRouteImport } from './routes/service-v-4-dark'
+import { Route as ServiceV5RouteImport } from './routes/service-v-5'
+import { Route as ServiceV5DarkRouteImport } from './routes/service-v-5-dark'
+import { Route as ServiceV6RouteImport } from './routes/service-v-6'
+import { Route as ServiceV6DarkRouteImport } from './routes/service-v-6-dark'
+import { Route as SystematicProjectHelpsToMatchMoreTheImpactRouteImport } from './routes/systematic-project-helps-to-match-more-the-impact'
+import { Route as TeamDetailsRouteImport } from './routes/team-details'
+import { Route as ThereIsAWayToFindInspirationForInteractionDesignRouteImport } from './routes/there-is-a-way-to-find-inspiration-for-interaction-design'
+import { Route as WaysOfLyingToYourselfAboutYourNewRelationshipRouteImport } from './routes/ways-of-lying-to-yourself-about-your-new-relationship'
+import { Route as WaysOfLyingToYourselfAboutYourNewRelationship2RouteImport } from './routes/ways-of-lying-to-yourself-about-your-new-relationship-2'
+import { Route as AxtraPortfolioMayongHunterInLandOfRocketGangstersRouteImport } from './routes/axtra-portfolio.mayong-hunter-in-land-of-rocket-gangsters'
+import { Route as AxtraPortfolioPocketGangster2RouteImport } from './routes/axtra-portfolio.pocket-gangster-2'
+import { Route as AxtraPortfolioPocketGangster2CopyRouteImport } from './routes/axtra-portfolio.pocket-gangster-2-copy'
+import { Route as AxtraPortfolioPocketGangster2CopyCopyRouteImport } from './routes/axtra-portfolio.pocket-gangster-2-copy-copy'
+import { Route as AxtraPortfolioPocketGangster2CopyCopy2RouteImport } from './routes/axtra-portfolio.pocket-gangster-2-copy-copy-2'
+import { Route as AxtraPortfolioPocketGangster2CopyCopy3RouteImport } from './routes/axtra-portfolio.pocket-gangster-2-copy-copy-3'
+import { Route as AxtraPortfolioPocketGangster2CopyCopy4RouteImport } from './routes/axtra-portfolio.pocket-gangster-2-copy-copy-4'
+import { Route as AxtraPortfolioRocketGangster1RouteImport } from './routes/axtra-portfolio.rocket-gangster-1'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -23,6 +68,21 @@ const IndexRoute = IndexRouteImport.update({
 const AboutUsRoute = AboutUsRouteImport.update({
   id: '/about-us',
   path: '/about-us',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutUsDarkRoute = AboutUsDarkRouteImport.update({
+  id: '/about-us-dark',
+  path: '/about-us-dark',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AboutUsV2Route = AboutUsV2RouteImport.update({
+  id: '/about-us-v-2',
+  path: '/about-us-v-2',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlogRoute = BlogRouteImport.update({
+  id: '/blog',
+  path: '/blog',
   getParentRoute: () => rootRouteImport,
 } as any)
 const BlogsRoute = BlogsRouteImport.update({
@@ -35,49 +95,604 @@ const ContactUsRoute = ContactUsRouteImport.update({
   path: '/contact-us',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ContactUsDarkRoute = ContactUsDarkRouteImport.update({
+  id: '/contact-us-dark',
+  path: '/contact-us-dark',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DigitalAgencyDarkRoute = DigitalAgencyDarkRouteImport.update({
+  id: '/digital-agency-dark',
+  path: '/digital-agency-dark',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DonateYourDesignForNewestDesignersToTryBetterRoute =
+  DonateYourDesignForNewestDesignersToTryBetterRouteImport.update({
+    id: '/donate-your-design-for-newest-designers-to-try-better',
+    path: '/donate-your-design-for-newest-designers-to-try-better',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const FaqsRoute = FaqsRouteImport.update({
+  id: '/faqs',
+  path: '/faqs',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FaqsDarkRoute = FaqsDarkRouteImport.update({
+  id: '/faqs-dark',
+  path: '/faqs-dark',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HowToBringFoldToYourStartupCompanyWithAxtraRoute =
+  HowToBringFoldToYourStartupCompanyWithAxtraRouteImport.update({
+    id: '/how-to-bring-fold-to-your-startup-company-with-axtra',
+    path: '/how-to-bring-fold-to-your-startup-company-with-axtra',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const HowToManageATalentedAndSuccessfulDeSignTeamRoute =
+  HowToManageATalentedAndSuccessfulDeSignTeamRouteImport.update({
+    id: '/how-to-manage-a-talented-and-successful-de-sign-team',
+    path: '/how-to-manage-a-talented-and-successful-de-sign-team',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const JobDetailsRoute = JobDetailsRouteImport.update({
+  id: '/job-details',
+  path: '/job-details',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OurCareersRoute = OurCareersRouteImport.update({
+  id: '/our-careers',
+  path: '/our-careers',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OurCareersDarkRoute = OurCareersDarkRouteImport.update({
+  id: '/our-careers-dark',
+  path: '/our-careers-dark',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const OurPortfolioRoute = OurPortfolioRouteImport.update({
   id: '/our-portfolio',
   path: '/our-portfolio',
   getParentRoute: () => rootRouteImport,
 } as any)
+const OurServicesRoute = OurServicesRouteImport.update({
+  id: '/our-services',
+  path: '/our-services',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OurServicesDarkRoute = OurServicesDarkRouteImport.update({
+  id: '/our-services-dark',
+  path: '/our-services-dark',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OurTeamRoute = OurTeamRouteImport.update({
+  id: '/our-team',
+  path: '/our-team',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OurTeamDarkRoute = OurTeamDarkRouteImport.update({
+  id: '/our-team-dark',
+  path: '/our-team-dark',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PortfolioDarkRoute = PortfolioDarkRouteImport.update({
+  id: '/portfolio-dark',
+  path: '/portfolio-dark',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PortfolioDetailsRoute = PortfolioDetailsRouteImport.update({
+  id: '/portfolio-details',
+  path: '/portfolio-details',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProjectsRoute = ProjectsRouteImport.update({
+  id: '/projects',
+  path: '/projects',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SamplePagesRoute = SamplePagesRouteImport.update({
+  id: '/sample-pages',
+  path: '/sample-pages',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServiceDetailsRoute = ServiceDetailsRouteImport.update({
+  id: '/service-details',
+  path: '/service-details',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServiceV2Route = ServiceV2RouteImport.update({
+  id: '/service-v-2',
+  path: '/service-v-2',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServiceV2DarkRoute = ServiceV2DarkRouteImport.update({
+  id: '/service-v-2-dark',
+  path: '/service-v-2-dark',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServiceV3Route = ServiceV3RouteImport.update({
+  id: '/service-v-3',
+  path: '/service-v-3',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServiceV3DarkRoute = ServiceV3DarkRouteImport.update({
+  id: '/service-v-3-dark',
+  path: '/service-v-3-dark',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServiceV4Route = ServiceV4RouteImport.update({
+  id: '/service-v-4',
+  path: '/service-v-4',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServiceV4DarkRoute = ServiceV4DarkRouteImport.update({
+  id: '/service-v-4-dark',
+  path: '/service-v-4-dark',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServiceV5Route = ServiceV5RouteImport.update({
+  id: '/service-v-5',
+  path: '/service-v-5',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServiceV5DarkRoute = ServiceV5DarkRouteImport.update({
+  id: '/service-v-5-dark',
+  path: '/service-v-5-dark',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServiceV6Route = ServiceV6RouteImport.update({
+  id: '/service-v-6',
+  path: '/service-v-6',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServiceV6DarkRoute = ServiceV6DarkRouteImport.update({
+  id: '/service-v-6-dark',
+  path: '/service-v-6-dark',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SystematicProjectHelpsToMatchMoreTheImpactRoute =
+  SystematicProjectHelpsToMatchMoreTheImpactRouteImport.update({
+    id: '/systematic-project-helps-to-match-more-the-impact',
+    path: '/systematic-project-helps-to-match-more-the-impact',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const TeamDetailsRoute = TeamDetailsRouteImport.update({
+  id: '/team-details',
+  path: '/team-details',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ThereIsAWayToFindInspirationForInteractionDesignRoute =
+  ThereIsAWayToFindInspirationForInteractionDesignRouteImport.update({
+    id: '/there-is-a-way-to-find-inspiration-for-interaction-design',
+    path: '/there-is-a-way-to-find-inspiration-for-interaction-design',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const WaysOfLyingToYourselfAboutYourNewRelationshipRoute =
+  WaysOfLyingToYourselfAboutYourNewRelationshipRouteImport.update({
+    id: '/ways-of-lying-to-yourself-about-your-new-relationship',
+    path: '/ways-of-lying-to-yourself-about-your-new-relationship',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const WaysOfLyingToYourselfAboutYourNewRelationship2Route =
+  WaysOfLyingToYourselfAboutYourNewRelationship2RouteImport.update({
+    id: '/ways-of-lying-to-yourself-about-your-new-relationship-2',
+    path: '/ways-of-lying-to-yourself-about-your-new-relationship-2',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const AxtraPortfolioMayongHunterInLandOfRocketGangstersRoute =
+  AxtraPortfolioMayongHunterInLandOfRocketGangstersRouteImport.update({
+    id: '/axtra-portfolio/mayong-hunter-in-land-of-rocket-gangsters',
+    path: '/axtra-portfolio/mayong-hunter-in-land-of-rocket-gangsters',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const AxtraPortfolioPocketGangster2Route =
+  AxtraPortfolioPocketGangster2RouteImport.update({
+    id: '/axtra-portfolio/pocket-gangster-2',
+    path: '/axtra-portfolio/pocket-gangster-2',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const AxtraPortfolioPocketGangster2CopyRoute =
+  AxtraPortfolioPocketGangster2CopyRouteImport.update({
+    id: '/axtra-portfolio/pocket-gangster-2-copy',
+    path: '/axtra-portfolio/pocket-gangster-2-copy',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const AxtraPortfolioPocketGangster2CopyCopyRoute =
+  AxtraPortfolioPocketGangster2CopyCopyRouteImport.update({
+    id: '/axtra-portfolio/pocket-gangster-2-copy-copy',
+    path: '/axtra-portfolio/pocket-gangster-2-copy-copy',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const AxtraPortfolioPocketGangster2CopyCopy2Route =
+  AxtraPortfolioPocketGangster2CopyCopy2RouteImport.update({
+    id: '/axtra-portfolio/pocket-gangster-2-copy-copy-2',
+    path: '/axtra-portfolio/pocket-gangster-2-copy-copy-2',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const AxtraPortfolioPocketGangster2CopyCopy3Route =
+  AxtraPortfolioPocketGangster2CopyCopy3RouteImport.update({
+    id: '/axtra-portfolio/pocket-gangster-2-copy-copy-3',
+    path: '/axtra-portfolio/pocket-gangster-2-copy-copy-3',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const AxtraPortfolioPocketGangster2CopyCopy4Route =
+  AxtraPortfolioPocketGangster2CopyCopy4RouteImport.update({
+    id: '/axtra-portfolio/pocket-gangster-2-copy-copy-4',
+    path: '/axtra-portfolio/pocket-gangster-2-copy-copy-4',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const AxtraPortfolioRocketGangster1Route =
+  AxtraPortfolioRocketGangster1RouteImport.update({
+    id: '/axtra-portfolio/rocket-gangster-1',
+    path: '/axtra-portfolio/rocket-gangster-1',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about-us': typeof AboutUsRoute
+  '/about-us-dark': typeof AboutUsDarkRoute
+  '/about-us-v-2': typeof AboutUsV2Route
+  '/blog': typeof BlogRoute
   '/blogs': typeof BlogsRoute
   '/contact-us': typeof ContactUsRoute
+  '/contact-us-dark': typeof ContactUsDarkRoute
+  '/digital-agency-dark': typeof DigitalAgencyDarkRoute
+  '/donate-your-design-for-newest-designers-to-try-better': typeof DonateYourDesignForNewestDesignersToTryBetterRoute
+  '/faqs': typeof FaqsRoute
+  '/faqs-dark': typeof FaqsDarkRoute
+  '/how-to-bring-fold-to-your-startup-company-with-axtra': typeof HowToBringFoldToYourStartupCompanyWithAxtraRoute
+  '/how-to-manage-a-talented-and-successful-de-sign-team': typeof HowToManageATalentedAndSuccessfulDeSignTeamRoute
+  '/job-details': typeof JobDetailsRoute
+  '/our-careers': typeof OurCareersRoute
+  '/our-careers-dark': typeof OurCareersDarkRoute
   '/our-portfolio': typeof OurPortfolioRoute
+  '/our-services': typeof OurServicesRoute
+  '/our-services-dark': typeof OurServicesDarkRoute
+  '/our-team': typeof OurTeamRoute
+  '/our-team-dark': typeof OurTeamDarkRoute
+  '/portfolio-dark': typeof PortfolioDarkRoute
+  '/portfolio-details': typeof PortfolioDetailsRoute
+  '/projects': typeof ProjectsRoute
+  '/sample-pages': typeof SamplePagesRoute
+  '/service-details': typeof ServiceDetailsRoute
+  '/service-v-2': typeof ServiceV2Route
+  '/service-v-2-dark': typeof ServiceV2DarkRoute
+  '/service-v-3': typeof ServiceV3Route
+  '/service-v-3-dark': typeof ServiceV3DarkRoute
+  '/service-v-4': typeof ServiceV4Route
+  '/service-v-4-dark': typeof ServiceV4DarkRoute
+  '/service-v-5': typeof ServiceV5Route
+  '/service-v-5-dark': typeof ServiceV5DarkRoute
+  '/service-v-6': typeof ServiceV6Route
+  '/service-v-6-dark': typeof ServiceV6DarkRoute
+  '/systematic-project-helps-to-match-more-the-impact': typeof SystematicProjectHelpsToMatchMoreTheImpactRoute
+  '/team-details': typeof TeamDetailsRoute
+  '/there-is-a-way-to-find-inspiration-for-interaction-design': typeof ThereIsAWayToFindInspirationForInteractionDesignRoute
+  '/ways-of-lying-to-yourself-about-your-new-relationship': typeof WaysOfLyingToYourselfAboutYourNewRelationshipRoute
+  '/ways-of-lying-to-yourself-about-your-new-relationship-2': typeof WaysOfLyingToYourselfAboutYourNewRelationship2Route
+  '/axtra-portfolio/mayong-hunter-in-land-of-rocket-gangsters': typeof AxtraPortfolioMayongHunterInLandOfRocketGangstersRoute
+  '/axtra-portfolio/pocket-gangster-2': typeof AxtraPortfolioPocketGangster2Route
+  '/axtra-portfolio/pocket-gangster-2-copy': typeof AxtraPortfolioPocketGangster2CopyRoute
+  '/axtra-portfolio/pocket-gangster-2-copy-copy': typeof AxtraPortfolioPocketGangster2CopyCopyRoute
+  '/axtra-portfolio/pocket-gangster-2-copy-copy-2': typeof AxtraPortfolioPocketGangster2CopyCopy2Route
+  '/axtra-portfolio/pocket-gangster-2-copy-copy-3': typeof AxtraPortfolioPocketGangster2CopyCopy3Route
+  '/axtra-portfolio/pocket-gangster-2-copy-copy-4': typeof AxtraPortfolioPocketGangster2CopyCopy4Route
+  '/axtra-portfolio/rocket-gangster-1': typeof AxtraPortfolioRocketGangster1Route
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about-us': typeof AboutUsRoute
+  '/about-us-dark': typeof AboutUsDarkRoute
+  '/about-us-v-2': typeof AboutUsV2Route
+  '/blog': typeof BlogRoute
   '/blogs': typeof BlogsRoute
   '/contact-us': typeof ContactUsRoute
+  '/contact-us-dark': typeof ContactUsDarkRoute
+  '/digital-agency-dark': typeof DigitalAgencyDarkRoute
+  '/donate-your-design-for-newest-designers-to-try-better': typeof DonateYourDesignForNewestDesignersToTryBetterRoute
+  '/faqs': typeof FaqsRoute
+  '/faqs-dark': typeof FaqsDarkRoute
+  '/how-to-bring-fold-to-your-startup-company-with-axtra': typeof HowToBringFoldToYourStartupCompanyWithAxtraRoute
+  '/how-to-manage-a-talented-and-successful-de-sign-team': typeof HowToManageATalentedAndSuccessfulDeSignTeamRoute
+  '/job-details': typeof JobDetailsRoute
+  '/our-careers': typeof OurCareersRoute
+  '/our-careers-dark': typeof OurCareersDarkRoute
   '/our-portfolio': typeof OurPortfolioRoute
+  '/our-services': typeof OurServicesRoute
+  '/our-services-dark': typeof OurServicesDarkRoute
+  '/our-team': typeof OurTeamRoute
+  '/our-team-dark': typeof OurTeamDarkRoute
+  '/portfolio-dark': typeof PortfolioDarkRoute
+  '/portfolio-details': typeof PortfolioDetailsRoute
+  '/projects': typeof ProjectsRoute
+  '/sample-pages': typeof SamplePagesRoute
+  '/service-details': typeof ServiceDetailsRoute
+  '/service-v-2': typeof ServiceV2Route
+  '/service-v-2-dark': typeof ServiceV2DarkRoute
+  '/service-v-3': typeof ServiceV3Route
+  '/service-v-3-dark': typeof ServiceV3DarkRoute
+  '/service-v-4': typeof ServiceV4Route
+  '/service-v-4-dark': typeof ServiceV4DarkRoute
+  '/service-v-5': typeof ServiceV5Route
+  '/service-v-5-dark': typeof ServiceV5DarkRoute
+  '/service-v-6': typeof ServiceV6Route
+  '/service-v-6-dark': typeof ServiceV6DarkRoute
+  '/systematic-project-helps-to-match-more-the-impact': typeof SystematicProjectHelpsToMatchMoreTheImpactRoute
+  '/team-details': typeof TeamDetailsRoute
+  '/there-is-a-way-to-find-inspiration-for-interaction-design': typeof ThereIsAWayToFindInspirationForInteractionDesignRoute
+  '/ways-of-lying-to-yourself-about-your-new-relationship': typeof WaysOfLyingToYourselfAboutYourNewRelationshipRoute
+  '/ways-of-lying-to-yourself-about-your-new-relationship-2': typeof WaysOfLyingToYourselfAboutYourNewRelationship2Route
+  '/axtra-portfolio/mayong-hunter-in-land-of-rocket-gangsters': typeof AxtraPortfolioMayongHunterInLandOfRocketGangstersRoute
+  '/axtra-portfolio/pocket-gangster-2': typeof AxtraPortfolioPocketGangster2Route
+  '/axtra-portfolio/pocket-gangster-2-copy': typeof AxtraPortfolioPocketGangster2CopyRoute
+  '/axtra-portfolio/pocket-gangster-2-copy-copy': typeof AxtraPortfolioPocketGangster2CopyCopyRoute
+  '/axtra-portfolio/pocket-gangster-2-copy-copy-2': typeof AxtraPortfolioPocketGangster2CopyCopy2Route
+  '/axtra-portfolio/pocket-gangster-2-copy-copy-3': typeof AxtraPortfolioPocketGangster2CopyCopy3Route
+  '/axtra-portfolio/pocket-gangster-2-copy-copy-4': typeof AxtraPortfolioPocketGangster2CopyCopy4Route
+  '/axtra-portfolio/rocket-gangster-1': typeof AxtraPortfolioRocketGangster1Route
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/about-us': typeof AboutUsRoute
+  '/about-us-dark': typeof AboutUsDarkRoute
+  '/about-us-v-2': typeof AboutUsV2Route
+  '/blog': typeof BlogRoute
   '/blogs': typeof BlogsRoute
   '/contact-us': typeof ContactUsRoute
+  '/contact-us-dark': typeof ContactUsDarkRoute
+  '/digital-agency-dark': typeof DigitalAgencyDarkRoute
+  '/donate-your-design-for-newest-designers-to-try-better': typeof DonateYourDesignForNewestDesignersToTryBetterRoute
+  '/faqs': typeof FaqsRoute
+  '/faqs-dark': typeof FaqsDarkRoute
+  '/how-to-bring-fold-to-your-startup-company-with-axtra': typeof HowToBringFoldToYourStartupCompanyWithAxtraRoute
+  '/how-to-manage-a-talented-and-successful-de-sign-team': typeof HowToManageATalentedAndSuccessfulDeSignTeamRoute
+  '/job-details': typeof JobDetailsRoute
+  '/our-careers': typeof OurCareersRoute
+  '/our-careers-dark': typeof OurCareersDarkRoute
   '/our-portfolio': typeof OurPortfolioRoute
+  '/our-services': typeof OurServicesRoute
+  '/our-services-dark': typeof OurServicesDarkRoute
+  '/our-team': typeof OurTeamRoute
+  '/our-team-dark': typeof OurTeamDarkRoute
+  '/portfolio-dark': typeof PortfolioDarkRoute
+  '/portfolio-details': typeof PortfolioDetailsRoute
+  '/projects': typeof ProjectsRoute
+  '/sample-pages': typeof SamplePagesRoute
+  '/service-details': typeof ServiceDetailsRoute
+  '/service-v-2': typeof ServiceV2Route
+  '/service-v-2-dark': typeof ServiceV2DarkRoute
+  '/service-v-3': typeof ServiceV3Route
+  '/service-v-3-dark': typeof ServiceV3DarkRoute
+  '/service-v-4': typeof ServiceV4Route
+  '/service-v-4-dark': typeof ServiceV4DarkRoute
+  '/service-v-5': typeof ServiceV5Route
+  '/service-v-5-dark': typeof ServiceV5DarkRoute
+  '/service-v-6': typeof ServiceV6Route
+  '/service-v-6-dark': typeof ServiceV6DarkRoute
+  '/systematic-project-helps-to-match-more-the-impact': typeof SystematicProjectHelpsToMatchMoreTheImpactRoute
+  '/team-details': typeof TeamDetailsRoute
+  '/there-is-a-way-to-find-inspiration-for-interaction-design': typeof ThereIsAWayToFindInspirationForInteractionDesignRoute
+  '/ways-of-lying-to-yourself-about-your-new-relationship': typeof WaysOfLyingToYourselfAboutYourNewRelationshipRoute
+  '/ways-of-lying-to-yourself-about-your-new-relationship-2': typeof WaysOfLyingToYourselfAboutYourNewRelationship2Route
+  '/axtra-portfolio/mayong-hunter-in-land-of-rocket-gangsters': typeof AxtraPortfolioMayongHunterInLandOfRocketGangstersRoute
+  '/axtra-portfolio/pocket-gangster-2': typeof AxtraPortfolioPocketGangster2Route
+  '/axtra-portfolio/pocket-gangster-2-copy': typeof AxtraPortfolioPocketGangster2CopyRoute
+  '/axtra-portfolio/pocket-gangster-2-copy-copy': typeof AxtraPortfolioPocketGangster2CopyCopyRoute
+  '/axtra-portfolio/pocket-gangster-2-copy-copy-2': typeof AxtraPortfolioPocketGangster2CopyCopy2Route
+  '/axtra-portfolio/pocket-gangster-2-copy-copy-3': typeof AxtraPortfolioPocketGangster2CopyCopy3Route
+  '/axtra-portfolio/pocket-gangster-2-copy-copy-4': typeof AxtraPortfolioPocketGangster2CopyCopy4Route
+  '/axtra-portfolio/rocket-gangster-1': typeof AxtraPortfolioRocketGangster1Route
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/about-us' | '/blogs' | '/contact-us' | '/our-portfolio'
+  fullPaths:
+    | '/'
+    | '/about-us'
+    | '/about-us-dark'
+    | '/about-us-v-2'
+    | '/blog'
+    | '/blogs'
+    | '/contact-us'
+    | '/contact-us-dark'
+    | '/digital-agency-dark'
+    | '/donate-your-design-for-newest-designers-to-try-better'
+    | '/faqs'
+    | '/faqs-dark'
+    | '/how-to-bring-fold-to-your-startup-company-with-axtra'
+    | '/how-to-manage-a-talented-and-successful-de-sign-team'
+    | '/job-details'
+    | '/our-careers'
+    | '/our-careers-dark'
+    | '/our-portfolio'
+    | '/our-services'
+    | '/our-services-dark'
+    | '/our-team'
+    | '/our-team-dark'
+    | '/portfolio-dark'
+    | '/portfolio-details'
+    | '/projects'
+    | '/sample-pages'
+    | '/service-details'
+    | '/service-v-2'
+    | '/service-v-2-dark'
+    | '/service-v-3'
+    | '/service-v-3-dark'
+    | '/service-v-4'
+    | '/service-v-4-dark'
+    | '/service-v-5'
+    | '/service-v-5-dark'
+    | '/service-v-6'
+    | '/service-v-6-dark'
+    | '/systematic-project-helps-to-match-more-the-impact'
+    | '/team-details'
+    | '/there-is-a-way-to-find-inspiration-for-interaction-design'
+    | '/ways-of-lying-to-yourself-about-your-new-relationship'
+    | '/ways-of-lying-to-yourself-about-your-new-relationship-2'
+    | '/axtra-portfolio/mayong-hunter-in-land-of-rocket-gangsters'
+    | '/axtra-portfolio/pocket-gangster-2'
+    | '/axtra-portfolio/pocket-gangster-2-copy'
+    | '/axtra-portfolio/pocket-gangster-2-copy-copy'
+    | '/axtra-portfolio/pocket-gangster-2-copy-copy-2'
+    | '/axtra-portfolio/pocket-gangster-2-copy-copy-3'
+    | '/axtra-portfolio/pocket-gangster-2-copy-copy-4'
+    | '/axtra-portfolio/rocket-gangster-1'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/about-us' | '/blogs' | '/contact-us' | '/our-portfolio'
+  to:
+    | '/'
+    | '/about-us'
+    | '/about-us-dark'
+    | '/about-us-v-2'
+    | '/blog'
+    | '/blogs'
+    | '/contact-us'
+    | '/contact-us-dark'
+    | '/digital-agency-dark'
+    | '/donate-your-design-for-newest-designers-to-try-better'
+    | '/faqs'
+    | '/faqs-dark'
+    | '/how-to-bring-fold-to-your-startup-company-with-axtra'
+    | '/how-to-manage-a-talented-and-successful-de-sign-team'
+    | '/job-details'
+    | '/our-careers'
+    | '/our-careers-dark'
+    | '/our-portfolio'
+    | '/our-services'
+    | '/our-services-dark'
+    | '/our-team'
+    | '/our-team-dark'
+    | '/portfolio-dark'
+    | '/portfolio-details'
+    | '/projects'
+    | '/sample-pages'
+    | '/service-details'
+    | '/service-v-2'
+    | '/service-v-2-dark'
+    | '/service-v-3'
+    | '/service-v-3-dark'
+    | '/service-v-4'
+    | '/service-v-4-dark'
+    | '/service-v-5'
+    | '/service-v-5-dark'
+    | '/service-v-6'
+    | '/service-v-6-dark'
+    | '/systematic-project-helps-to-match-more-the-impact'
+    | '/team-details'
+    | '/there-is-a-way-to-find-inspiration-for-interaction-design'
+    | '/ways-of-lying-to-yourself-about-your-new-relationship'
+    | '/ways-of-lying-to-yourself-about-your-new-relationship-2'
+    | '/axtra-portfolio/mayong-hunter-in-land-of-rocket-gangsters'
+    | '/axtra-portfolio/pocket-gangster-2'
+    | '/axtra-portfolio/pocket-gangster-2-copy'
+    | '/axtra-portfolio/pocket-gangster-2-copy-copy'
+    | '/axtra-portfolio/pocket-gangster-2-copy-copy-2'
+    | '/axtra-portfolio/pocket-gangster-2-copy-copy-3'
+    | '/axtra-portfolio/pocket-gangster-2-copy-copy-4'
+    | '/axtra-portfolio/rocket-gangster-1'
   id:
-    '__root__' | '/' | '/about-us' | '/blogs' | '/contact-us' | '/our-portfolio'
+    | '__root__'
+    | '/'
+    | '/about-us'
+    | '/about-us-dark'
+    | '/about-us-v-2'
+    | '/blog'
+    | '/blogs'
+    | '/contact-us'
+    | '/contact-us-dark'
+    | '/digital-agency-dark'
+    | '/donate-your-design-for-newest-designers-to-try-better'
+    | '/faqs'
+    | '/faqs-dark'
+    | '/how-to-bring-fold-to-your-startup-company-with-axtra'
+    | '/how-to-manage-a-talented-and-successful-de-sign-team'
+    | '/job-details'
+    | '/our-careers'
+    | '/our-careers-dark'
+    | '/our-portfolio'
+    | '/our-services'
+    | '/our-services-dark'
+    | '/our-team'
+    | '/our-team-dark'
+    | '/portfolio-dark'
+    | '/portfolio-details'
+    | '/projects'
+    | '/sample-pages'
+    | '/service-details'
+    | '/service-v-2'
+    | '/service-v-2-dark'
+    | '/service-v-3'
+    | '/service-v-3-dark'
+    | '/service-v-4'
+    | '/service-v-4-dark'
+    | '/service-v-5'
+    | '/service-v-5-dark'
+    | '/service-v-6'
+    | '/service-v-6-dark'
+    | '/systematic-project-helps-to-match-more-the-impact'
+    | '/team-details'
+    | '/there-is-a-way-to-find-inspiration-for-interaction-design'
+    | '/ways-of-lying-to-yourself-about-your-new-relationship'
+    | '/ways-of-lying-to-yourself-about-your-new-relationship-2'
+    | '/axtra-portfolio/mayong-hunter-in-land-of-rocket-gangsters'
+    | '/axtra-portfolio/pocket-gangster-2'
+    | '/axtra-portfolio/pocket-gangster-2-copy'
+    | '/axtra-portfolio/pocket-gangster-2-copy-copy'
+    | '/axtra-portfolio/pocket-gangster-2-copy-copy-2'
+    | '/axtra-portfolio/pocket-gangster-2-copy-copy-3'
+    | '/axtra-portfolio/pocket-gangster-2-copy-copy-4'
+    | '/axtra-portfolio/rocket-gangster-1'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutUsRoute: typeof AboutUsRoute
+  AboutUsDarkRoute: typeof AboutUsDarkRoute
+  AboutUsV2Route: typeof AboutUsV2Route
+  BlogRoute: typeof BlogRoute
   BlogsRoute: typeof BlogsRoute
   ContactUsRoute: typeof ContactUsRoute
+  ContactUsDarkRoute: typeof ContactUsDarkRoute
+  DigitalAgencyDarkRoute: typeof DigitalAgencyDarkRoute
+  DonateYourDesignForNewestDesignersToTryBetterRoute: typeof DonateYourDesignForNewestDesignersToTryBetterRoute
+  FaqsRoute: typeof FaqsRoute
+  FaqsDarkRoute: typeof FaqsDarkRoute
+  HowToBringFoldToYourStartupCompanyWithAxtraRoute: typeof HowToBringFoldToYourStartupCompanyWithAxtraRoute
+  HowToManageATalentedAndSuccessfulDeSignTeamRoute: typeof HowToManageATalentedAndSuccessfulDeSignTeamRoute
+  JobDetailsRoute: typeof JobDetailsRoute
+  OurCareersRoute: typeof OurCareersRoute
+  OurCareersDarkRoute: typeof OurCareersDarkRoute
   OurPortfolioRoute: typeof OurPortfolioRoute
+  OurServicesRoute: typeof OurServicesRoute
+  OurServicesDarkRoute: typeof OurServicesDarkRoute
+  OurTeamRoute: typeof OurTeamRoute
+  OurTeamDarkRoute: typeof OurTeamDarkRoute
+  PortfolioDarkRoute: typeof PortfolioDarkRoute
+  PortfolioDetailsRoute: typeof PortfolioDetailsRoute
+  ProjectsRoute: typeof ProjectsRoute
+  SamplePagesRoute: typeof SamplePagesRoute
+  ServiceDetailsRoute: typeof ServiceDetailsRoute
+  ServiceV2Route: typeof ServiceV2Route
+  ServiceV2DarkRoute: typeof ServiceV2DarkRoute
+  ServiceV3Route: typeof ServiceV3Route
+  ServiceV3DarkRoute: typeof ServiceV3DarkRoute
+  ServiceV4Route: typeof ServiceV4Route
+  ServiceV4DarkRoute: typeof ServiceV4DarkRoute
+  ServiceV5Route: typeof ServiceV5Route
+  ServiceV5DarkRoute: typeof ServiceV5DarkRoute
+  ServiceV6Route: typeof ServiceV6Route
+  ServiceV6DarkRoute: typeof ServiceV6DarkRoute
+  SystematicProjectHelpsToMatchMoreTheImpactRoute: typeof SystematicProjectHelpsToMatchMoreTheImpactRoute
+  TeamDetailsRoute: typeof TeamDetailsRoute
+  ThereIsAWayToFindInspirationForInteractionDesignRoute: typeof ThereIsAWayToFindInspirationForInteractionDesignRoute
+  WaysOfLyingToYourselfAboutYourNewRelationshipRoute: typeof WaysOfLyingToYourselfAboutYourNewRelationshipRoute
+  WaysOfLyingToYourselfAboutYourNewRelationship2Route: typeof WaysOfLyingToYourselfAboutYourNewRelationship2Route
+  AxtraPortfolioMayongHunterInLandOfRocketGangstersRoute: typeof AxtraPortfolioMayongHunterInLandOfRocketGangstersRoute
+  AxtraPortfolioPocketGangster2Route: typeof AxtraPortfolioPocketGangster2Route
+  AxtraPortfolioPocketGangster2CopyRoute: typeof AxtraPortfolioPocketGangster2CopyRoute
+  AxtraPortfolioPocketGangster2CopyCopyRoute: typeof AxtraPortfolioPocketGangster2CopyCopyRoute
+  AxtraPortfolioPocketGangster2CopyCopy2Route: typeof AxtraPortfolioPocketGangster2CopyCopy2Route
+  AxtraPortfolioPocketGangster2CopyCopy3Route: typeof AxtraPortfolioPocketGangster2CopyCopy3Route
+  AxtraPortfolioPocketGangster2CopyCopy4Route: typeof AxtraPortfolioPocketGangster2CopyCopy4Route
+  AxtraPortfolioRocketGangster1Route: typeof AxtraPortfolioRocketGangster1Route
 }
 
 declare module '@tanstack/react-router' {
@@ -96,6 +711,27 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutUsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about-us-dark': {
+      id: '/about-us-dark'
+      path: '/about-us-dark'
+      fullPath: '/about-us-dark'
+      preLoaderRoute: typeof AboutUsDarkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/about-us-v-2': {
+      id: '/about-us-v-2'
+      path: '/about-us-v-2'
+      fullPath: '/about-us-v-2'
+      preLoaderRoute: typeof AboutUsV2RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog': {
+      id: '/blog'
+      path: '/blog'
+      fullPath: '/blog'
+      preLoaderRoute: typeof BlogRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/blogs': {
       id: '/blogs'
       path: '/blogs'
@@ -110,11 +746,305 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ContactUsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/contact-us-dark': {
+      id: '/contact-us-dark'
+      path: '/contact-us-dark'
+      fullPath: '/contact-us-dark'
+      preLoaderRoute: typeof ContactUsDarkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/digital-agency-dark': {
+      id: '/digital-agency-dark'
+      path: '/digital-agency-dark'
+      fullPath: '/digital-agency-dark'
+      preLoaderRoute: typeof DigitalAgencyDarkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/donate-your-design-for-newest-designers-to-try-better': {
+      id: '/donate-your-design-for-newest-designers-to-try-better'
+      path: '/donate-your-design-for-newest-designers-to-try-better'
+      fullPath: '/donate-your-design-for-newest-designers-to-try-better'
+      preLoaderRoute: typeof DonateYourDesignForNewestDesignersToTryBetterRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/faqs': {
+      id: '/faqs'
+      path: '/faqs'
+      fullPath: '/faqs'
+      preLoaderRoute: typeof FaqsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/faqs-dark': {
+      id: '/faqs-dark'
+      path: '/faqs-dark'
+      fullPath: '/faqs-dark'
+      preLoaderRoute: typeof FaqsDarkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/how-to-bring-fold-to-your-startup-company-with-axtra': {
+      id: '/how-to-bring-fold-to-your-startup-company-with-axtra'
+      path: '/how-to-bring-fold-to-your-startup-company-with-axtra'
+      fullPath: '/how-to-bring-fold-to-your-startup-company-with-axtra'
+      preLoaderRoute: typeof HowToBringFoldToYourStartupCompanyWithAxtraRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/how-to-manage-a-talented-and-successful-de-sign-team': {
+      id: '/how-to-manage-a-talented-and-successful-de-sign-team'
+      path: '/how-to-manage-a-talented-and-successful-de-sign-team'
+      fullPath: '/how-to-manage-a-talented-and-successful-de-sign-team'
+      preLoaderRoute: typeof HowToManageATalentedAndSuccessfulDeSignTeamRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/job-details': {
+      id: '/job-details'
+      path: '/job-details'
+      fullPath: '/job-details'
+      preLoaderRoute: typeof JobDetailsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/our-careers': {
+      id: '/our-careers'
+      path: '/our-careers'
+      fullPath: '/our-careers'
+      preLoaderRoute: typeof OurCareersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/our-careers-dark': {
+      id: '/our-careers-dark'
+      path: '/our-careers-dark'
+      fullPath: '/our-careers-dark'
+      preLoaderRoute: typeof OurCareersDarkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/our-portfolio': {
       id: '/our-portfolio'
       path: '/our-portfolio'
       fullPath: '/our-portfolio'
       preLoaderRoute: typeof OurPortfolioRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/our-services': {
+      id: '/our-services'
+      path: '/our-services'
+      fullPath: '/our-services'
+      preLoaderRoute: typeof OurServicesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/our-services-dark': {
+      id: '/our-services-dark'
+      path: '/our-services-dark'
+      fullPath: '/our-services-dark'
+      preLoaderRoute: typeof OurServicesDarkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/our-team': {
+      id: '/our-team'
+      path: '/our-team'
+      fullPath: '/our-team'
+      preLoaderRoute: typeof OurTeamRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/our-team-dark': {
+      id: '/our-team-dark'
+      path: '/our-team-dark'
+      fullPath: '/our-team-dark'
+      preLoaderRoute: typeof OurTeamDarkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/portfolio-dark': {
+      id: '/portfolio-dark'
+      path: '/portfolio-dark'
+      fullPath: '/portfolio-dark'
+      preLoaderRoute: typeof PortfolioDarkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/portfolio-details': {
+      id: '/portfolio-details'
+      path: '/portfolio-details'
+      fullPath: '/portfolio-details'
+      preLoaderRoute: typeof PortfolioDetailsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/projects': {
+      id: '/projects'
+      path: '/projects'
+      fullPath: '/projects'
+      preLoaderRoute: typeof ProjectsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sample-pages': {
+      id: '/sample-pages'
+      path: '/sample-pages'
+      fullPath: '/sample-pages'
+      preLoaderRoute: typeof SamplePagesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/service-details': {
+      id: '/service-details'
+      path: '/service-details'
+      fullPath: '/service-details'
+      preLoaderRoute: typeof ServiceDetailsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/service-v-2': {
+      id: '/service-v-2'
+      path: '/service-v-2'
+      fullPath: '/service-v-2'
+      preLoaderRoute: typeof ServiceV2RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/service-v-2-dark': {
+      id: '/service-v-2-dark'
+      path: '/service-v-2-dark'
+      fullPath: '/service-v-2-dark'
+      preLoaderRoute: typeof ServiceV2DarkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/service-v-3': {
+      id: '/service-v-3'
+      path: '/service-v-3'
+      fullPath: '/service-v-3'
+      preLoaderRoute: typeof ServiceV3RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/service-v-3-dark': {
+      id: '/service-v-3-dark'
+      path: '/service-v-3-dark'
+      fullPath: '/service-v-3-dark'
+      preLoaderRoute: typeof ServiceV3DarkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/service-v-4': {
+      id: '/service-v-4'
+      path: '/service-v-4'
+      fullPath: '/service-v-4'
+      preLoaderRoute: typeof ServiceV4RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/service-v-4-dark': {
+      id: '/service-v-4-dark'
+      path: '/service-v-4-dark'
+      fullPath: '/service-v-4-dark'
+      preLoaderRoute: typeof ServiceV4DarkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/service-v-5': {
+      id: '/service-v-5'
+      path: '/service-v-5'
+      fullPath: '/service-v-5'
+      preLoaderRoute: typeof ServiceV5RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/service-v-5-dark': {
+      id: '/service-v-5-dark'
+      path: '/service-v-5-dark'
+      fullPath: '/service-v-5-dark'
+      preLoaderRoute: typeof ServiceV5DarkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/service-v-6': {
+      id: '/service-v-6'
+      path: '/service-v-6'
+      fullPath: '/service-v-6'
+      preLoaderRoute: typeof ServiceV6RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/service-v-6-dark': {
+      id: '/service-v-6-dark'
+      path: '/service-v-6-dark'
+      fullPath: '/service-v-6-dark'
+      preLoaderRoute: typeof ServiceV6DarkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/systematic-project-helps-to-match-more-the-impact': {
+      id: '/systematic-project-helps-to-match-more-the-impact'
+      path: '/systematic-project-helps-to-match-more-the-impact'
+      fullPath: '/systematic-project-helps-to-match-more-the-impact'
+      preLoaderRoute: typeof SystematicProjectHelpsToMatchMoreTheImpactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/team-details': {
+      id: '/team-details'
+      path: '/team-details'
+      fullPath: '/team-details'
+      preLoaderRoute: typeof TeamDetailsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/there-is-a-way-to-find-inspiration-for-interaction-design': {
+      id: '/there-is-a-way-to-find-inspiration-for-interaction-design'
+      path: '/there-is-a-way-to-find-inspiration-for-interaction-design'
+      fullPath: '/there-is-a-way-to-find-inspiration-for-interaction-design'
+      preLoaderRoute: typeof ThereIsAWayToFindInspirationForInteractionDesignRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ways-of-lying-to-yourself-about-your-new-relationship': {
+      id: '/ways-of-lying-to-yourself-about-your-new-relationship'
+      path: '/ways-of-lying-to-yourself-about-your-new-relationship'
+      fullPath: '/ways-of-lying-to-yourself-about-your-new-relationship'
+      preLoaderRoute: typeof WaysOfLyingToYourselfAboutYourNewRelationshipRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ways-of-lying-to-yourself-about-your-new-relationship-2': {
+      id: '/ways-of-lying-to-yourself-about-your-new-relationship-2'
+      path: '/ways-of-lying-to-yourself-about-your-new-relationship-2'
+      fullPath: '/ways-of-lying-to-yourself-about-your-new-relationship-2'
+      preLoaderRoute: typeof WaysOfLyingToYourselfAboutYourNewRelationship2RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/axtra-portfolio/mayong-hunter-in-land-of-rocket-gangsters': {
+      id: '/axtra-portfolio/mayong-hunter-in-land-of-rocket-gangsters'
+      path: '/axtra-portfolio/mayong-hunter-in-land-of-rocket-gangsters'
+      fullPath: '/axtra-portfolio/mayong-hunter-in-land-of-rocket-gangsters'
+      preLoaderRoute: typeof AxtraPortfolioMayongHunterInLandOfRocketGangstersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/axtra-portfolio/pocket-gangster-2': {
+      id: '/axtra-portfolio/pocket-gangster-2'
+      path: '/axtra-portfolio/pocket-gangster-2'
+      fullPath: '/axtra-portfolio/pocket-gangster-2'
+      preLoaderRoute: typeof AxtraPortfolioPocketGangster2RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/axtra-portfolio/pocket-gangster-2-copy': {
+      id: '/axtra-portfolio/pocket-gangster-2-copy'
+      path: '/axtra-portfolio/pocket-gangster-2-copy'
+      fullPath: '/axtra-portfolio/pocket-gangster-2-copy'
+      preLoaderRoute: typeof AxtraPortfolioPocketGangster2CopyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/axtra-portfolio/pocket-gangster-2-copy-copy': {
+      id: '/axtra-portfolio/pocket-gangster-2-copy-copy'
+      path: '/axtra-portfolio/pocket-gangster-2-copy-copy'
+      fullPath: '/axtra-portfolio/pocket-gangster-2-copy-copy'
+      preLoaderRoute: typeof AxtraPortfolioPocketGangster2CopyCopyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/axtra-portfolio/pocket-gangster-2-copy-copy-2': {
+      id: '/axtra-portfolio/pocket-gangster-2-copy-copy-2'
+      path: '/axtra-portfolio/pocket-gangster-2-copy-copy-2'
+      fullPath: '/axtra-portfolio/pocket-gangster-2-copy-copy-2'
+      preLoaderRoute: typeof AxtraPortfolioPocketGangster2CopyCopy2RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/axtra-portfolio/pocket-gangster-2-copy-copy-3': {
+      id: '/axtra-portfolio/pocket-gangster-2-copy-copy-3'
+      path: '/axtra-portfolio/pocket-gangster-2-copy-copy-3'
+      fullPath: '/axtra-portfolio/pocket-gangster-2-copy-copy-3'
+      preLoaderRoute: typeof AxtraPortfolioPocketGangster2CopyCopy3RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/axtra-portfolio/pocket-gangster-2-copy-copy-4': {
+      id: '/axtra-portfolio/pocket-gangster-2-copy-copy-4'
+      path: '/axtra-portfolio/pocket-gangster-2-copy-copy-4'
+      fullPath: '/axtra-portfolio/pocket-gangster-2-copy-copy-4'
+      preLoaderRoute: typeof AxtraPortfolioPocketGangster2CopyCopy4RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/axtra-portfolio/rocket-gangster-1': {
+      id: '/axtra-portfolio/rocket-gangster-1'
+      path: '/axtra-portfolio/rocket-gangster-1'
+      fullPath: '/axtra-portfolio/rocket-gangster-1'
+      preLoaderRoute: typeof AxtraPortfolioRocketGangster1RouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -123,9 +1053,67 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutUsRoute: AboutUsRoute,
+  AboutUsDarkRoute: AboutUsDarkRoute,
+  AboutUsV2Route: AboutUsV2Route,
+  BlogRoute: BlogRoute,
   BlogsRoute: BlogsRoute,
   ContactUsRoute: ContactUsRoute,
+  ContactUsDarkRoute: ContactUsDarkRoute,
+  DigitalAgencyDarkRoute: DigitalAgencyDarkRoute,
+  DonateYourDesignForNewestDesignersToTryBetterRoute:
+    DonateYourDesignForNewestDesignersToTryBetterRoute,
+  FaqsRoute: FaqsRoute,
+  FaqsDarkRoute: FaqsDarkRoute,
+  HowToBringFoldToYourStartupCompanyWithAxtraRoute:
+    HowToBringFoldToYourStartupCompanyWithAxtraRoute,
+  HowToManageATalentedAndSuccessfulDeSignTeamRoute:
+    HowToManageATalentedAndSuccessfulDeSignTeamRoute,
+  JobDetailsRoute: JobDetailsRoute,
+  OurCareersRoute: OurCareersRoute,
+  OurCareersDarkRoute: OurCareersDarkRoute,
   OurPortfolioRoute: OurPortfolioRoute,
+  OurServicesRoute: OurServicesRoute,
+  OurServicesDarkRoute: OurServicesDarkRoute,
+  OurTeamRoute: OurTeamRoute,
+  OurTeamDarkRoute: OurTeamDarkRoute,
+  PortfolioDarkRoute: PortfolioDarkRoute,
+  PortfolioDetailsRoute: PortfolioDetailsRoute,
+  ProjectsRoute: ProjectsRoute,
+  SamplePagesRoute: SamplePagesRoute,
+  ServiceDetailsRoute: ServiceDetailsRoute,
+  ServiceV2Route: ServiceV2Route,
+  ServiceV2DarkRoute: ServiceV2DarkRoute,
+  ServiceV3Route: ServiceV3Route,
+  ServiceV3DarkRoute: ServiceV3DarkRoute,
+  ServiceV4Route: ServiceV4Route,
+  ServiceV4DarkRoute: ServiceV4DarkRoute,
+  ServiceV5Route: ServiceV5Route,
+  ServiceV5DarkRoute: ServiceV5DarkRoute,
+  ServiceV6Route: ServiceV6Route,
+  ServiceV6DarkRoute: ServiceV6DarkRoute,
+  SystematicProjectHelpsToMatchMoreTheImpactRoute:
+    SystematicProjectHelpsToMatchMoreTheImpactRoute,
+  TeamDetailsRoute: TeamDetailsRoute,
+  ThereIsAWayToFindInspirationForInteractionDesignRoute:
+    ThereIsAWayToFindInspirationForInteractionDesignRoute,
+  WaysOfLyingToYourselfAboutYourNewRelationshipRoute:
+    WaysOfLyingToYourselfAboutYourNewRelationshipRoute,
+  WaysOfLyingToYourselfAboutYourNewRelationship2Route:
+    WaysOfLyingToYourselfAboutYourNewRelationship2Route,
+  AxtraPortfolioMayongHunterInLandOfRocketGangstersRoute:
+    AxtraPortfolioMayongHunterInLandOfRocketGangstersRoute,
+  AxtraPortfolioPocketGangster2Route: AxtraPortfolioPocketGangster2Route,
+  AxtraPortfolioPocketGangster2CopyRoute:
+    AxtraPortfolioPocketGangster2CopyRoute,
+  AxtraPortfolioPocketGangster2CopyCopyRoute:
+    AxtraPortfolioPocketGangster2CopyCopyRoute,
+  AxtraPortfolioPocketGangster2CopyCopy2Route:
+    AxtraPortfolioPocketGangster2CopyCopy2Route,
+  AxtraPortfolioPocketGangster2CopyCopy3Route:
+    AxtraPortfolioPocketGangster2CopyCopy3Route,
+  AxtraPortfolioPocketGangster2CopyCopy4Route:
+    AxtraPortfolioPocketGangster2CopyCopy4Route,
+  AxtraPortfolioRocketGangster1Route: AxtraPortfolioRocketGangster1Route,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
