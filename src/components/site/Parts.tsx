@@ -20,7 +20,7 @@ export function ArrowLink({
   return (
     <Link
       to={to}
-      className="group inline-flex items-center gap-3 border-b border-foreground pb-2 text-lg font-normal transition-colors hover:border-primary hover:text-primary"
+      className="motion-link group inline-flex items-center gap-3 border-b border-foreground pb-2 text-lg font-normal transition-colors hover:border-primary hover:text-primary"
     >
       {children}
       <ArrowUpRight className="size-5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -73,7 +73,7 @@ function VideoTile({ id, index }: { id: string; index: number }) {
   const [playing, setPlaying] = useState(false);
   const label = `Featured video ${index + 1}`;
   return (
-    <div className="relative aspect-video overflow-hidden bg-card">
+    <div data-motion-tile className="video-tile relative aspect-video overflow-hidden bg-card">
       {playing ? (
         <iframe
           className="absolute inset-0 size-full"

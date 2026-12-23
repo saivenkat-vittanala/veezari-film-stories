@@ -174,3 +174,72 @@
     letter-spacing: -0.02em;
   }
 }
+
+/* Motion enhances the existing cinematic design without changing layout. */
+.reading-progress {
+  position: fixed;
+  inset: 0 0 auto;
+  height: 2px;
+  z-index: 60;
+  background: var(--primary);
+  transform: scaleX(0);
+  transform-origin: left;
+  pointer-events: none;
+}
+
+@keyframes cinematic-reveal {
+  from { opacity: 0; transform: translate3d(0, 24px, 0); }
+  to { opacity: 1; transform: translate3d(0, 0, 0); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .motion-reveal {
+    animation: cinematic-reveal 720ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+  main dl > .motion-reveal:nth-child(2),
+  main [data-motion-tile].motion-reveal:nth-child(3n + 2) { animation-delay: 70ms; }
+  main dl > .motion-reveal:nth-child(3),
+  main [data-motion-tile].motion-reveal:nth-child(3n) { animation-delay: 140ms; }
+  main dl > .motion-reveal:nth-child(4) { animation-delay: 210ms; }
+
+  .parallax-layer {
+    transform: translate3d(0, var(--parallax-y, 0px), 0) scale(1.22);
+    will-change: transform;
+  }
+  .motion-link {
+    transition: color 220ms ease, border-color 220ms ease, gap 300ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .video-tile {
+    transition: box-shadow 300ms ease;
+  }
+  .video-tile img { transition: transform 650ms cubic-bezier(0.16, 1, 0.3, 1), opacity 300ms ease; }
+  header nav a { position: relative; }
+  header nav a::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 -6px;
+    height: 1px;
+    background: var(--primary);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 250ms ease;
+  }
+  header nav a:is(:hover, :focus-visible, [data-status="active"])::after { transform: scaleX(1); }
+  main :is(input, textarea) { transition: border-color 200ms ease, box-shadow 200ms ease; }
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .motion-link:hover { gap: 1.25rem; }
+  .video-tile:hover { box-shadow: 0 0 0 1px var(--primary), 0 12px 35px color-mix(in oklab, var(--primary) 10%, transparent); }
+  .video-tile:hover img { transform: scale(1.055); }
+  main ol > li { transition: background-color 250ms ease; }
+  main ol > li:hover { background-color: color-mix(in oklab, var(--primary) 4%, transparent); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reading-progress { display: none; }
+  main *, header *, footer * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -49,9 +49,10 @@ function Index() {
       <section className="relative overflow-hidden bg-stage">
         <img
           src={images.heroBg}
+          data-parallax
           alt=""
           fetchPriority="high"
-          className="absolute inset-0 size-full object-cover opacity-70"
+          className="parallax-layer absolute inset-0 size-full object-cover opacity-70"
         />
         <div className="relative mx-auto grid max-w-7xl gap-12 px-5 pt-20 pb-16 md:px-8 md:pt-28 lg:grid-cols-[1.5fr_1fr] lg:items-end">
           <div>
