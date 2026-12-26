@@ -4,6 +4,7 @@ import { PageHero } from "@/components/site/Parts";
 import { SampleDirectory, sampleHead } from "@/components/site/Samples";
 
 export const Route = createFileRoute("/sample-pages")({
+  staticData: { sitemap: false },
   head: () => sampleHead("Sample Pages"),
   component: SamplePages,
 });

@@ -5,6 +5,7 @@ import { samplePages } from "@/lib/site";
 const page = samplePages.find((page) => page.path === "/our-services-dark")!;
 
 export const Route = createFileRoute("/our-services-dark")({
+  staticData: { sitemap: false },
   head: () => sampleHead(page.title),
   component: SampleRoute,
 });

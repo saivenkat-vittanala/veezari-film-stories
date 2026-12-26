@@ -8,6 +8,7 @@ const description =
   "Meer Abdulla, film maker of the iconic Telugu film Padamati Sandhya Ragam (1987), is planning its sequel, Maro Sandhya Ragam, through VeeZari Films.";
 
 export const Route = createFileRoute("/about-us")({
+  staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title },

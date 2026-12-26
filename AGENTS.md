@@ -34,3 +34,5 @@ use the editor.
 - Site copy, contact details, video ids and image references live in `src/lib/site.ts`; pages import from there instead of repeating them. Why: one place to update business details.
 - Shared page furniture (header, footer, section parts) lives in `src/components/site/` and is mounted once in `src/routes/__root.tsx`. Why: every page shares the same shell.
 - Page paths keep the original WordPress slugs (`/about-us`, `/our-portfolio`, `/blogs`, `/contact-us`). Why: existing links to the old site keep working.
+
+- Sitemap URLs derive from explicit `staticData.sitemap` route decisions via `src/lib/sitemap.ts`; preserved noindex samples stay excluded. Why: search discovery follows the router without a duplicate page list.

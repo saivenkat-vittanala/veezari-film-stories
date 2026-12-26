@@ -9,6 +9,7 @@ const description =
   "Promoted by Meer Abdulla, VeeZari Films makes romantic comedies with inspiring messages for worldwide distribution, giving opportunity to new film talent.";
 
 export const Route = createFileRoute("/")({
+  staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title },

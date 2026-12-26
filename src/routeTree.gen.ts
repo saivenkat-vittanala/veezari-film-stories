@@ -46,6 +46,7 @@ import { Route as ServiceV5RouteImport } from './routes/service-v-5'
 import { Route as ServiceV5DarkRouteImport } from './routes/service-v-5-dark'
 import { Route as ServiceV6RouteImport } from './routes/service-v-6'
 import { Route as ServiceV6DarkRouteImport } from './routes/service-v-6-dark'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SystematicProjectHelpsToMatchMoreTheImpactRouteImport } from './routes/systematic-project-helps-to-match-more-the-impact'
 import { Route as TeamDetailsRouteImport } from './routes/team-details'
 import { Route as ThereIsAWayToFindInspirationForInteractionDesignRouteImport } from './routes/there-is-a-way-to-find-inspiration-for-interaction-design'
@@ -248,6 +249,11 @@ const ServiceV6DarkRoute = ServiceV6DarkRouteImport.update({
   path: '/service-v-6-dark',
   getParentRoute: () => rootRouteImport,
 } as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SystematicProjectHelpsToMatchMoreTheImpactRoute =
   SystematicProjectHelpsToMatchMoreTheImpactRouteImport.update({
     id: '/systematic-project-helps-to-match-more-the-impact',
@@ -364,6 +370,7 @@ export interface FileRoutesByFullPath {
   '/service-v-5-dark': typeof ServiceV5DarkRoute
   '/service-v-6': typeof ServiceV6Route
   '/service-v-6-dark': typeof ServiceV6DarkRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/systematic-project-helps-to-match-more-the-impact': typeof SystematicProjectHelpsToMatchMoreTheImpactRoute
   '/team-details': typeof TeamDetailsRoute
   '/there-is-a-way-to-find-inspiration-for-interaction-design': typeof ThereIsAWayToFindInspirationForInteractionDesignRoute
@@ -416,6 +423,7 @@ export interface FileRoutesByTo {
   '/service-v-5-dark': typeof ServiceV5DarkRoute
   '/service-v-6': typeof ServiceV6Route
   '/service-v-6-dark': typeof ServiceV6DarkRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/systematic-project-helps-to-match-more-the-impact': typeof SystematicProjectHelpsToMatchMoreTheImpactRoute
   '/team-details': typeof TeamDetailsRoute
   '/there-is-a-way-to-find-inspiration-for-interaction-design': typeof ThereIsAWayToFindInspirationForInteractionDesignRoute
@@ -469,6 +477,7 @@ export interface FileRoutesById {
   '/service-v-5-dark': typeof ServiceV5DarkRoute
   '/service-v-6': typeof ServiceV6Route
   '/service-v-6-dark': typeof ServiceV6DarkRoute
+  '/sitemap.xml': typeof SitemapDotxmlRoute
   '/systematic-project-helps-to-match-more-the-impact': typeof SystematicProjectHelpsToMatchMoreTheImpactRoute
   '/team-details': typeof TeamDetailsRoute
   '/there-is-a-way-to-find-inspiration-for-interaction-design': typeof ThereIsAWayToFindInspirationForInteractionDesignRoute
@@ -523,6 +532,7 @@ export interface FileRouteTypes {
     | '/service-v-5-dark'
     | '/service-v-6'
     | '/service-v-6-dark'
+    | '/sitemap.xml'
     | '/systematic-project-helps-to-match-more-the-impact'
     | '/team-details'
     | '/there-is-a-way-to-find-inspiration-for-interaction-design'
@@ -575,6 +585,7 @@ export interface FileRouteTypes {
     | '/service-v-5-dark'
     | '/service-v-6'
     | '/service-v-6-dark'
+    | '/sitemap.xml'
     | '/systematic-project-helps-to-match-more-the-impact'
     | '/team-details'
     | '/there-is-a-way-to-find-inspiration-for-interaction-design'
@@ -627,6 +638,7 @@ export interface FileRouteTypes {
     | '/service-v-5-dark'
     | '/service-v-6'
     | '/service-v-6-dark'
+    | '/sitemap.xml'
     | '/systematic-project-helps-to-match-more-the-impact'
     | '/team-details'
     | '/there-is-a-way-to-find-inspiration-for-interaction-design'
@@ -680,6 +692,7 @@ export interface RootRouteChildren {
   ServiceV5DarkRoute: typeof ServiceV5DarkRoute
   ServiceV6Route: typeof ServiceV6Route
   ServiceV6DarkRoute: typeof ServiceV6DarkRoute
+  SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SystematicProjectHelpsToMatchMoreTheImpactRoute: typeof SystematicProjectHelpsToMatchMoreTheImpactRoute
   TeamDetailsRoute: typeof TeamDetailsRoute
   ThereIsAWayToFindInspirationForInteractionDesignRoute: typeof ThereIsAWayToFindInspirationForInteractionDesignRoute
@@ -956,6 +969,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServiceV6DarkRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/systematic-project-helps-to-match-more-the-impact': {
       id: '/systematic-project-helps-to-match-more-the-impact'
       path: '/systematic-project-helps-to-match-more-the-impact'
@@ -1091,6 +1111,7 @@ const rootRouteChildren: RootRouteChildren = {
   ServiceV5DarkRoute: ServiceV5DarkRoute,
   ServiceV6Route: ServiceV6Route,
   ServiceV6DarkRoute: ServiceV6DarkRoute,
+  SitemapDotxmlRoute: SitemapDotxmlRoute,
   SystematicProjectHelpsToMatchMoreTheImpactRoute:
     SystematicProjectHelpsToMatchMoreTheImpactRoute,
   TeamDetailsRoute: TeamDetailsRoute,

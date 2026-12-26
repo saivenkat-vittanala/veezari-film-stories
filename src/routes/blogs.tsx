@@ -8,6 +8,7 @@ const description =
   "Watch featured videos from VeeZari Films and film maker Meer Abdulla: interviews, press meets and events.";
 
 export const Route = createFileRoute("/blogs")({
+  staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title },

@@ -5,6 +5,7 @@ import { samplePages } from "@/lib/site";
 const page = samplePages.find((page) => page.path === "/axtra-portfolio/pocket-gangster-2-copy-copy-3")!;
 
 export const Route = createFileRoute("/axtra-portfolio/pocket-gangster-2-copy-copy-3")({
+  staticData: { sitemap: false },
   head: () => sampleHead(page.title),
   component: SampleRoute,
 });

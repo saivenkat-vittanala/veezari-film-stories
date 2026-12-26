@@ -8,6 +8,7 @@ const description =
   "Feature work from VeeZari Films: Padamati Sandhya Ragam, Maro Sandhya Ragam, Ramayan, Vishwam Vande and Vedam Naadam.";
 
 export const Route = createFileRoute("/our-portfolio")({
+  staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title },

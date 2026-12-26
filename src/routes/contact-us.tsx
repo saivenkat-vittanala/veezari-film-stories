@@ -9,6 +9,7 @@ const description =
   "Get in touch with Meer Abdulla and VeeZari Films in Hyderabad, India — by phone, email or the contact form.";
 
 export const Route = createFileRoute("/contact-us")({
+  staticData: { sitemap: true },
   head: () => ({
     meta: [
       { title },
